@@ -1,8 +1,6 @@
 cask "terrapin" do
-  # PLACEHOLDER: version と sha256 は仮の値です。.github/workflows/update-cask.yml が
-  # scripts/update-cask.py で、最初の公開リリースのものに書き換えます（手で書き換えない）。
-  version "0.0.0" # PLACEHOLDER
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000" # PLACEHOLDER
+  version "0.1.0"
+  sha256 "dc72c331154e690024aa2b43ba42cbbb608ca06ad0e885f468a75991f45a15c1"
 
   url "https://github.com/kajisho5/Terrapin/releases/download/v#{version}/Terrapin-#{version}.dmg"
   name "Terrapin"
