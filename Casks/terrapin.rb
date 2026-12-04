@@ -1,6 +1,6 @@
 cask "terrapin" do
-  version "0.1.1"
-  sha256 "333344b11dfbdda81e02b328678b24c24e373955a94dc4ac4b26ed6a862f49d7"
+  version "0.1.2"
+  sha256 "82c0ef18084a897364730f4c671c50f9f65013f05e81e89129cb8ebdd2b8fc7b"
 
   url "https://github.com/kajisho5/Terrapin/releases/download/v#{version}/Terrapin-#{version}.dmg"
   name "Terrapin"
